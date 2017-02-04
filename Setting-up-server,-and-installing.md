@@ -91,7 +91,7 @@ session.gc_maxlifetime = 21600
 
 Once that is done, you should be ready to import data from wigle.
 One option is to run "backup database" in the wigle app, which will backup the entire local db from the device to a file called "backup-xxxxxxxxxxxxx.sqlite".
-Move that over to your pc (you might have to move it to another folder on the phone to be able to access it over usb from pc). Open the .sqlite file and export each table to a seperate .csv file. On windows "DB Browser for SQLite" (https://github.com/sqlitebrowser/sqlitebrowser) is a great tool.
+Move that over to your pc (you might have to move it to another folder on the phone to be able to access it over usb from pc). Open the .sqlite file and export each table to a seperate .csv file. On windows [DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser) is a great tool.
 In "DB Browser for SQLite", choose "File, Export, Table(s) as CSV file". Select "location" and "network". You can keep "Column names in the first line" checked, keep "Field separator" at the default ",", and keep "Quote character" at the default ". Under "New line characters", select "Unix: LF (\n)".
 Once you have a "network.csv" and a "location.csv" file, those can be imported with the "Upload network file" and "Upload location file" options on the "tools" page.
 
