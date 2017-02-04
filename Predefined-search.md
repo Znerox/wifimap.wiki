@@ -9,12 +9,16 @@ To make a predefined search, you need to run queries against the database, that 
 
 Example 1, networks that match the SSID "MyCompany-Hotspot", and vendor "ZYXEL COMMUNICATIONS CORPORATION"
 
-`UPDATE network SET predefined_search='Example-1' WHERE ssid LIKE 'MyCompany-Hotspot' AND vendor LIKE 'ZYXEL COMMUNICATIONS CORPORATION';`
+`UPDATE network SET predefined_search='example_1' WHERE ssid LIKE 'MyCompany-Hotspot' AND vendor LIKE 'ZYXEL COMMUNICATIONS CORPORATION';`
 
-Example 2, networks from a specific ISP. This looks for an SSID consisting of a string, then 4 digits, then 3 lower case letters (and it's 5GHz counterpart). The MAC of the router must also be registered to Netgear.
+Example 2, networks from a specific ISP. This looks for an SSID consisting of a set string, then 4 digits, then 3 lower case letters (and its 5GHz counterpart). The MAC of the router must also be registered to Netgear.
 
-`UPDATE network SET predefined_search='Example-2' WHERE (ssid REGEXP '^SomeISP[0-9][0-9][0-9][0-9][a-z][a-z][a-z]$' OR ssid REGEXP '^SomeISP[0-9][0-9][0-9][0-9][a-z][a-z][a-z]-5GHz$') AND vendor LIKE 'NETGEAR';`
+`UPDATE network SET predefined_search='example_2' WHERE (ssid REGEXP '^SomeISP[0-9][0-9][0-9][0-9][a-z][a-z][a-z]$' OR ssid REGEXP '^SomeISP[0-9][0-9][0-9][0-9][a-z][a-z][a-z]-5GHz$') AND vendor LIKE 'NETGEAR';`
 
 [Regular expressions](http://www.regular-expressions.info) are very useful when selecting networks with SSID following a set pattern.
 
-When the networks in the databse have been tagged with their "predefined search", all you need to do is add each search to the dropdown menu.
+When the networks in the databse have been tagged with their "predefined search", all you need to do is add each search to the dropdown menu. Do this by editing wifimap\index.html
+Add from line 153 and downwards
+
+`<option value="example_1">MyCompany Hotspot</option>
+<option value="example_2">Some ISP</option>`
