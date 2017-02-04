@@ -1,3 +1,5 @@
+![](http://i.imgur.com/YKovIke.png)
+
 ####What is predefined search?
 
 "Predefined search" is a way to pregenerate searches (as complicated as you want really), and have it easily accessible by a dropdown list. This is useful, to group together networks that have something common between them.
