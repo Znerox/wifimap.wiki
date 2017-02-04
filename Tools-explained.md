@@ -1,4 +1,5 @@
 ![](http://i.imgur.com/XbV5vJ8.png)
+[High resolution image](http://i.imgur.com/XbV5vJ8.png)
 
 First of all, when uploading files I recommend always keeping the original files. There are some bugs at the moment which leads to a small percentage of uploaded data having wrong ssid, or other incorrect data. Some of these networks containing incorrect information are automatically being deleted by the "Update fields in network table" script. In case of future bug fixes, you might need to empty/drop the database, and upload the files again.
 
