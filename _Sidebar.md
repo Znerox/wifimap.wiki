@@ -1,6 +1,6 @@
 **Installing**
 * [[Preparations]]
-* [[Setting up server, and installing]]
+* [[Populating the database]]
 
 
 **Using the system**
