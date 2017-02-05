@@ -5,5 +5,6 @@
 
 **Using the system**
 * [[Tools explained]]
+* [[Client data]]
 * [[Predefined search]]
 
