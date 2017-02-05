@@ -1,4 +1,5 @@
 **Installing**
+* [[Preparations]]
 * [[Setting up server, and installing]]
 
 
