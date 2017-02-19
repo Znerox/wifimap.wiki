@@ -8,3 +8,7 @@
 * [[Client data]]
 * [[Predefined search]]
 
+**UI**
+* [[Main view]]
+* [[Location view]]
+* [[Clients view]]
