@@ -9,6 +9,6 @@
 * [[Predefined search]]
 
 **UI**
-* [[Main view]]
+* [[Overview]]
 * [[Location view]]
 * [[Clients view]]
