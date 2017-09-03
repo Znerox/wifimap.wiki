@@ -1,11 +1,11 @@
 ![](http://i.imgur.com/x9izavz.png)
 
-####What is predefined search?
+#### What is predefined search?
 
 "Predefined search" is a way to pregenerate searches (as complicated as you want really), and have it easily accessible by a dropdown list. This is useful, to group together networks that have something common between them.
 You can for example show networks belonging to a specific ISP. Or networks with different SSID and vendor, that all acts as cellular hotspots.
 
-####Setting up your own predefined search
+#### Setting up your own predefined search
 In the database, there is a field called "predefined_search" in the "network" table. When selecting a predefined search, you simply get all networks with this tag in the field.
 To make a predefined search, you need to run queries against the database, that defines the group of network that you want to tie to a selection in the dropdown menu. Note that you should run the various tools, including "Lookup MAC address for routers", prior to this.
 
