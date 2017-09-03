@@ -1,4 +1,4 @@
-####Requirements
+#### Requirements
 A web server (like Apache) with PHP and MySQL
 
 I have tested this on Debian 7/8, with PHP 5.6.
@@ -6,7 +6,7 @@ I have tested this on Debian 7/8, with PHP 5.6.
 The following packages are required for full functionality: php5 (or higher, untested), mysql-server, php5-mysql (or higher, untested), php5-curl (or higher, untested)
 
 
-####File structure and permissions:
+#### File structure and permissions:
 Place the "wifimap" folder on your web server, and make it available for the users of the map (e.g. make it public if you want public access to the map).
 The "tools" folder include various tools that are used to import data and update the database as needed.
 Place the "tools" folder on your web server, and set up web server permissions so only those who need to administer the database can access it.
@@ -14,7 +14,7 @@ Place the "tools" folder on your web server, and set up web server permissions s
 Once  that is done, make sure the user running the web server have necessary permission to folder "../tools/php/uploads". That is necessary for importing data. You can set "777"( full access for every user on the system) to make sure this is not giving you any problems. Note that currently all files uploaded (imported) are being stored forever, or until overwritten by another file with the same name.
 
 
-####Database:
+#### Database:
 If you are using phpMyAdmin you can run everything in "dbsetup" to create the database.
 You might have to log out and log in again to see the new database.
 It's recommended to create a new user with access only to the "wifimap" database info.
