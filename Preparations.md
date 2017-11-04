@@ -11,7 +11,7 @@ Place the "wifimap" folder on your web server, and make it available for the use
 The "tools" folder include various tools that are used to import data and update the database as needed.
 Place the "tools" folder on your web server, and set up web server permissions so only those who need to administer the database can access it.
 
-Once  that is done, make sure the user running the web server have necessary permission to folder "../tools/php/uploads". That is necessary for importing data. You can set "777"( full access for every user on the system) to make sure this is not giving you any problems. Note that currently all files uploaded (imported) are being stored forever, or until overwritten by another file with the same name.
+Create a folder named "uploads" in "../tools/php" and make sure the user running the web server have necessary permission to the "../tools/php/uploads" folder. You can set "777"( full access for every user on the system) to make sure this is not giving you any problems. Note that currently all files uploaded (imported) are being stored forever, or until overwritten by another file with the same name.
 
 
 #### Database:
