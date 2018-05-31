@@ -1,9 +1,9 @@
 #### Requirements
 A web server (like Apache) with PHP and MySQL
 
-I have tested this on Debian 7/8, with PHP 5.6.
+I have tested this on Debian 7/8/9.
 
-The following packages are required for full functionality: php5 (or higher, untested), mysql-server, php5-mysql (or higher, untested), php5-curl (or higher, untested)
+The following packages are required for full functionality: php, mysql-server, php-mysql, php-curl
 
 
 #### File structure and permissions:
