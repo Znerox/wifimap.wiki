@@ -1,7 +1,7 @@
 #### Requirements
 A web server (like Apache) with PHP and MySQL
 
-I have tested this on Debian 7/8/9.
+I have tested this on Debian.
 
 The following packages are required for full functionality: php, mysql-server, php-mysql, php-curl
 
@@ -30,7 +30,7 @@ To support uploading big files, and running scripts for a long period of time, c
 Example from Debian with Apache web server
 
 in the file:
-/etc/php5/apache2/php.ini
+/etc/php/7.0/apache2/php.ini
 
 Find these lines:
 ```
