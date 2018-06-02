@@ -20,6 +20,6 @@ Example 2, networks from a specific ISP. This looks for an SSID consisting of a 
 [Regular expressions](http://www.regular-expressions.info) are very useful when selecting networks with SSID following a set pattern.
 
 When the networks in the databse have been tagged with their "predefined search", all you need to do is add each search to the dropdown menu. Do this by editing wifimap\index.html
-Add from line 153 and downwards
+Add below line 148
 
 `<option value="example_1">MyCompany Hotspot</option><option value="example_2">Some ISP</option>`
