@@ -9,6 +9,6 @@
 * [[Predefined search]]
 
 **UI**
-* [[Networks]]
+* [[Networks view]]
 * [[Location view]]
 * [[Clients view]]
