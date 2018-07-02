@@ -1,3 +1,3 @@
-![Overview](http://i.imgur.com/JgS1zgD.png)
+![Overview](https://i.imgur.com/Whzz9bL.png)
 
 The main view shows the WiFi routers/access points in your database. This view is based on the "network" table in your database.
