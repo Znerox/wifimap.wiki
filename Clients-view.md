@@ -1,5 +1,5 @@
 This is one of the more advanced features available. In the clients view, you get information about a single client at a time. A client can be anything connecting to a WiFi network, like a pc or phone. You have to manually copy a MAC address from the main view, then search for it here. If a client has been seen connected to a WiFi network (MAC address), and that network is in the database, you will see it as a green marker on the map. You also see yellow markers for networks with an SSID matching an SSID probed by the client searched for. Sometimes, you will have many networks with the same SSID. If the client has been seen connected to one of these networks (again, based on MAC address), then all the other networks matching the SSID will be filtered, and will not show on the map. If you still want to see these networks, you can untick the "No unlikely probes" checkbox, to have them show as red markers.
 
-![](http://i.imgur.com/k4lQvV5.png)
+![](https://i.imgur.com/k4lQvV5.png)
 
-![](http://i.imgur.com/A45rHWN.png)
+![](https://i.imgur.com/A45rHWN.png)
