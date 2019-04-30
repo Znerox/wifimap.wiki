@@ -31,4 +31,4 @@ Currently it goes through 500 different OUI's before stopping and printing out s
 This looks up each WiFi client in the database, and checks if that client has been observed connected to any router/AP (based on MAC address) currently in the database. It also checks if that client has been probing for an SSID that matches that of any router/AP currently in the database. Both of these operations can take a very long time, as there are a number of comparisons done between uploaded data and existing data to make sure the data stored is correct.
 
 ### Upload data from older versions of wigle/aircrack-ng
-Use this if you got data captured by wigle prior to mid-2016, or aircrack-ng prior to early-2015
+Use this if you got data captured by wigle prior to mid-2016, or airodump-ng prior to early-2015
