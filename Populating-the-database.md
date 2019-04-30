@@ -7,4 +7,4 @@ Once you have a "network.csv" and a "location.csv" file, those can be imported w
 
 In "wifimap\js\settings.js" there are several settings that can be changed. Thoose include the center off the map, and the IP address/URL to the site. Those NEED to be set for everything to work correctly. It is also possible to set language. English is default, Norwegian partially supported.
 
-![](https://i.imgur.com/hXsE8fs.png)
+![](https://i.imgur.com/Gx3h8Qc.png)
