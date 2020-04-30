@@ -56,7 +56,7 @@ Useful Docker commands:
 * bring down containers: `docker-compose down`(from same folder as docker-compose.yml)
 * list running containers: `docker ps`
 * list all containers: `docker ps -a`
-* update container (if update available): `docker pull znerox/wifimap` `docker pull mysql`
+* update container (if update available): `docker pull znerox/wifimap` `docker pull mysql`  
 `docker pull phpmyadmin/phpmyadmin`
 * list images: `docker images`
 * remove old image: `docker rmi image` replace image with IMAGE ID (you only need the first few characters)
