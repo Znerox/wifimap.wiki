@@ -17,8 +17,7 @@ Create a folder named "uploads" in "../tools/php" and make sure the user running
 
 
 ### Database:
-If you are using phpMyAdmin you can copy everything in the "dbsetup" file to the "SQL" tab in phpMyAdmin to create the database. You might have to log out and log in again to see the new database.
-It's recommended to create a new user with access only to the "wifimap" database.
+It's strongly recommended to create a new user with access only to the "wifimap" database.
 There are a total number of 5 files named "dbinfo.php" where you need to enter the credentials for the MySQL user.
 They are located in:
 1. ../tools/php/
