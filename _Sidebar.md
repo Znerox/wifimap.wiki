@@ -1,5 +1,6 @@
 **Installing**
-* [[Preparations]]
+* [[Running in Docker (recommended)]]
+* [[Running in VM]]
 * [[Populating the database]]
 
 
