@@ -5,7 +5,7 @@ I have tested this on Debian.
 
 The following packages are required for full functionality: php, mysql-server, php-mysql, php-curl
 
-Google made changes in 2018, requiring an API key, even if you are well under the free limit for traffic. [Get API Key](https://developers.google.com/maps/documentation/javascript/get-api-key#get-an-api-key) to get rid of "For development purposes only" watermark (this also breaks map themes).
+Google made changes in 2018, requiring an API key, even if you are well under the free limit for traffic. [Get API Key](https://developers.google.com/maps/documentation/javascript/get-api-key#get-an-api-key).
 
 
 ### File structure and permissions:
