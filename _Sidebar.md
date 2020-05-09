@@ -1,6 +1,6 @@
 **Setup**
 * [[Running in Docker (recommended)]]
-* [[Running in VM]]
+* [[Installation without Docker]]
 * [[Populating the database]]
 
 
