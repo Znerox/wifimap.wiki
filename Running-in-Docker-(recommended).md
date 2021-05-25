@@ -50,6 +50,11 @@ services:
         PMA_HOST: wifimap-mysql
     depends_on:
         - wifimap-mysql
+    environment:
+        - server=wifimap-mysql
+        - database=wifimap
+        - username=root
+        - password=password
 
   wifimap-mysql:
     image: mysql
@@ -64,3 +69,8 @@ services:
 volumes:
   db_data:
 ````
+### Running container without using docker-compose
+Using docker-compose will set up a MySQL database server, and get the system up and running quickly.
+But in some situations this is impractical, for example if you already have a database server running (like MariaDB or MySQL).
+To run the Docker container with an existing database, pass arguments along to the container like this:
+`docker run -e "server=DATABASE_IP_or_hostname" -e "database=DATABASE" -e "username=USERNAME" -e "password=PASSWORD" znerox/wifimap`
