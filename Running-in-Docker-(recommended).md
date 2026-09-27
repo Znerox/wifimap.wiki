@@ -18,7 +18,7 @@ Some general, useful Docker commands:
 * Bring down all wifimap containers: `docker-compose down`(from the folder where docker-compose.yml is located)
 * List running containers: `docker ps`
 * List all containers: `docker ps -a`
-* Update container (if update available): `docker pull znerox/wifimap` `docker pull mysql`  
+* Update container (if update available): `docker pull ghcr.io/znerox/wifimap:latest` `docker pull mysql:8.4`  
 `docker pull phpmyadmin/phpmyadmin`
 * List images: `docker images`
 * Remove old image: `docker rmi image` replace image with IMAGE ID (you only need the first few characters)
@@ -26,28 +26,14 @@ Some general, useful Docker commands:
 
 docker-compose.yml example:
 ````
-version: "2"
-
 services:
   wifimap:
-    image: znerox/wifimap
+    image: ghcr.io/znerox/wifimap:latest
     hostname: wifimap
     container_name: wifimap
-    restart: always
+    restart: unless-stopped
     ports:
-      - 80:80
-    depends_on:
-        - wifimap-mysql
-
-  wifimap-phpmyadmin:
-    image: phpmyadmin/phpmyadmin
-    hostname: wifimap-phpmyadmin
-    container_name: wifimap-phpmyadmin
-    restart: always
-    ports:
-        - 8080:80
-    environment:
-        PMA_HOST: wifimap-mysql
+        - 80:80
     depends_on:
         - wifimap-mysql
     environment:
@@ -55,22 +41,34 @@ services:
         - database=wifimap
         - username=root
         - password=password
+        - environment=release
+        - google_maps_api_key=YOUR_API_KEY
+
+
+  wifimap-phpmyadmin:
+    image: phpmyadmin/phpmyadmin
+    hostname: wifimap-phpmyadmin
+    container_name: wifimap-phpmyadmin
+    restart: unless-stopped
+    ports:
+        - 8080:80
+    environment:
+        PMA_HOST: wifimap-mysql
+    depends_on:
+        - wifimap-mysql
 
   wifimap-mysql:
-    image: mysql
+    image: mysql:8.4
     hostname: wifimap-mysql
     container_name: wifimap-mysql
-    restart: always
+    restart: unless-stopped
     volumes:
-        - db_data:/var/lib/mysql
+        - ./wifimap_db_data:/var/lib/mysql
     environment:
         MYSQL_ROOT_PASSWORD: password
-
-volumes:
-  db_data:
 ````
 ### Running container without using docker-compose
 Using docker-compose will set up a MySQL database server, and get the system up and running quickly.
 But in some situations this is impractical, for example if you already have a database server running (like MariaDB or MySQL).
 To run the Docker container with an existing database, pass arguments along to the container like this:
-`docker run -e "server=DATABASE_IP_or_hostname" -e "database=DATABASE" -e "username=USERNAME" -e "password=PASSWORD" znerox/wifimap`
+`docker run -e "server=DATABASE_IP_or_hostname" -e "database=DATABASE" -e "username=USERNAME" -e "password=PASSWORD" -e "google_maps_api_key=YOUR_API_KEY" ghcr.io/znerox/wifimap:latest`
