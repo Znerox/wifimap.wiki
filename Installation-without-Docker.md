@@ -1,3 +1,5 @@
+## The guide is not maintained, running the docker image is recommended.
+
 ### Requirements
 A web server (like Apache) with PHP and MySQL
 
