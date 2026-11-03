@@ -1,9 +1,9 @@
 ### Getting Docker running
-Instead of manually setting up a web server with PHP support and a MySQL database, the whole system can be run in self-contained Docker containers. Here's [documentation](https://docs.docker.com/engine/install/debian/) on how to install Docker Engine on Debian. You might also need to do `apt-get install docker-compose`.  
+Instead of manually setting up a web server with PHP support and a MySQL database, the whole system can be run in self-contained Docker containers. Here's [documentation](https://docs.docker.com/engine/install/debian/) on how to install Docker Engine on Debian. You might also need to do `apt-get install docker.io docker-compose`.  
 Once Docker is installed, you need to tell Docker how to set up wifimap. There is a premade file that contains all the needed instructions. You can download the file and run it by typing:
 ````
 $ curl -sSL https://raw.githubusercontent.com/Znerox/wifimap/master/docker-compose.yml > docker-compose.yml
-$ docker-compose up -d
+$ docker compose up -d
 ````
 That's all you need to do, and Docker will take care of the rest. If needed, the ports the webservers run on can be changed in the docker-compose.yml file.  
 ### Accessing the system
